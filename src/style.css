@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@400;700&display=swap');
+body{--bg:linear-gradient(160deg,#ffe4ee,#f8b7cf);--card:#fffafc;--ink:#4a1f33;--accent:#c2366b;margin:0;min-height:100vh;background:var(--bg) fixed;color:var(--ink);font:16px/1.6 Nunito,sans-serif}
+body[data-theme=aurora]{--bg:linear-gradient(160deg,#071a2f,#0f6b5c 55%,#4b2a7b);--card:#0d2238;--ink:#e6fff6;--accent:#48e0b0}
+body[data-theme=fire]{--bg:linear-gradient(0deg,#c2410c,#5c1206 50%,#1c0503);--card:#2b0d07;--ink:#ffedd5;--accent:#ff8a2a}
+body[data-theme=lightning]{--bg:linear-gradient(160deg,#0b1026,#2b2f77);--card:#141a3d;--ink:#eef2ff;--accent:#ffe14d}
+body[data-theme=pantai]{--bg:linear-gradient(180deg,#8fd8ee,#d9f4f4 55%,#f3dca8);--card:#fff;--ink:#0b3c4c;--accent:#08798c}
+main{position:relative;max-width:640px;margin:auto;padding:16px}
+h1{font-family:'Dancing Script',cursive;font-size:2.6rem;margin:0}
+header,nav,form{display:flex;flex-wrap:wrap;gap:8px;align-items:center}header{justify-content:space-between}nav{margin:12px 0}
+.card{background:var(--card);border-radius:16px;padding:16px;margin-bottom:16px;overflow-wrap:anywhere}
+.login{position:relative;max-width:320px;margin:12vh auto;flex-direction:column;align-items:stretch;text-align:center}
+img,video{width:100%;border-radius:10px}
+input,select,button{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--accent);background:var(--card);color:var(--ink);min-width:0}
+input{flex:1}button{cursor:pointer}button[aria-pressed=true]{outline:3px solid var(--accent)}:focus-visible{outline:2px solid var(--accent)}
+.status{margin-right:12px}.status b{display:inline-block;width:10px;height:10px;border-radius:50%;background:#999;margin-right:4px}.status b.on{background:#22c55e}
+.bubble{white-space:pre-wrap;padding:8px 12px;border:1px solid var(--accent);border-radius:12px}.bubble.user{margin-left:20%}
+.sky{position:fixed;inset:0;overflow:hidden;pointer-events:none}.sky i{position:absolute;top:-30px;font-style:normal;opacity:.6;animation:fall 24s linear infinite}
+[data-theme=fire] .sky i{animation-direction:reverse}
+@keyframes fall{to{transform:translateY(110vh) rotate(240deg)}}
+@media(prefers-reduced-motion:reduce){.sky{display:none}}
